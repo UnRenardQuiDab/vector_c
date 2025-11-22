@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   vector.h                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bwisniew <bwisniew@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lcottet <lcottet@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/02/26 14:11:59 by bwisniew          #+#    #+#             */
-/*   Updated: 2024/03/18 19:26:40 by bwisniew         ###   ########.fr       */
+/*   Updated: 2025/11/19 18:24:22 by lcottet          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,10 @@ void	vector_free(t_vector *vector);
 ssize_t	vector_search(t_vector *vector,
 			void *search_value, int (*search)(void*, void*));
 void	vector_foreach(t_vector *vector, void (*f)(void *));
+void	*vector_get(t_vector *vector, size_t index);
+size_t	vector_binary_search(
+			t_vector *vector,
+			void *value,
+			int (*compare)(void *, void *));
 
 #endif
